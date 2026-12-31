@@ -7,7 +7,7 @@
 <script>
 var MOI='https://hocdieuduong.github.io/'+location.search+location.hash;
 var daCai=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
-if(daCai)setTimeout(function(){location.replace(MOI)},3000);else location.replace(MOI);
+if(daCai)setTimeout(function(){location.replace('https://hocdieuduong.github.io/?tu=cu'+location.hash)},3000);else location.replace(MOI);
 </script>
 <noscript><meta http-equiv="refresh" content="0;url=https://hocdieuduong.github.io/"></noscript>
 <style>body{font-family:system-ui,sans-serif;text-align:center;padding:40px 16px;color:#1b4f82}a{color:#1b4f82}</style>
